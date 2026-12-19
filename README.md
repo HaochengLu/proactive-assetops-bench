@@ -49,10 +49,10 @@ We optimize **inference** for *proactive* LLM agents that monitor industrial ass
 ## 2. Model and Setup
 
 - **Model:** GPU runs use `Qwen/Qwen2.5-7B-Instruct-AWQ` with four-bit AWQ quantization. Local mock runs use the deterministic `MockClient` (`--backend mock`).
-- **Framework:** Benchmark harness: Python 3.10+ standard library. Chiller6 GPU experiments use vLLM 0.10.2 with prefix caching OFF/ON; exact dependencies and configuration are documented in [experiments/chiller6](experiments/chiller6/).
+- **Framework:** Benchmark harness: Python 3.10+ standard library. Chiller6 and Pump3 GPU experiments use vLLM 0.10.2 with prefix caching OFF/ON; exact dependencies and configuration are documented in [experiments/chiller6](experiments/chiller6/) and [experiments/pump3](experiments/pump3/).
 - **Dataset:** Two built-in scenarios in `raw_data/` (`task_01_chiller6`, `task_02_pump3`; chiller and pump telemetry with distractor assets, FMEA manuals, work orders, approval and forbidden-tool policies), converted to `scenarios/public` + hidden `scenarios/gt`. Committed in this repo under the MIT License. New AssetOpsBench scenarios plug in via `framework.convert` (see [`docs/README_ZH.md`](docs/README_ZH.md) §5).
 - **Changes from the upstream implementation:** AssetOpsBench tasks are re-framed as *proactive*, time-stepped replays: observations are released per tick, tools are truncated at replay time, ground truth is physically separated from the agent, and prompts are append-only so that every turn's prefix is byte-identical to the previous request.
-- **Hardware:** Harness development and footprint measurements: Apple macOS, CPython 3.12.2, CPU only. Chiller6 GPU experiments: one NVIDIA Tesla T4 (16 GB nominal GPU memory).
+- **Hardware:** Harness development and footprint measurements: Apple macOS, CPython 3.12.2, CPU only. Chiller6 and Pump3 GPU experiments: one NVIDIA Tesla T4 per run (16 GB nominal GPU memory).
 
 ---
 
