@@ -49,10 +49,10 @@ We optimize **inference** for *proactive* LLM agents that monitor industrial ass
 ## 2. Model and Setup
 
 - **Model:** GPU runs use `Qwen/Qwen2.5-7B-Instruct-AWQ` with four-bit AWQ quantization. Local mock runs use the deterministic `MockClient` (`--backend mock`).
-- **Framework:** Benchmark harness: Python 3.10+ standard library. Chiller6 GPU experiments use vLLM 0.10.2 with prefix caching OFF/ON; exact dependencies and configuration are documented in [experiments/chiller6](experiments/chiller6/).
+- **Framework:** Benchmark harness: Python 3.10+ standard library. Chiller6 and Pump3 GPU experiments use vLLM 0.10.2 with prefix caching OFF/ON; exact dependencies and configuration are documented in [experiments/chiller6](experiments/chiller6/) and [experiments/pump3](experiments/pump3/).
 - **Dataset:** Two built-in scenarios in `raw_data/` (`task_01_chiller6`, `task_02_pump3`; chiller and pump telemetry with distractor assets, FMEA manuals, work orders, approval and forbidden-tool policies), converted to `scenarios/public` + hidden `scenarios/gt`. Committed in this repo under the MIT License. New AssetOpsBench scenarios plug in via `framework.convert` (see [`docs/README_ZH.md`](docs/README_ZH.md) §5).
 - **Changes from the upstream implementation:** AssetOpsBench tasks are re-framed as *proactive*, time-stepped replays: observations are released per tick, tools are truncated at replay time, ground truth is physically separated from the agent, and prompts are append-only so that every turn's prefix is byte-identical to the previous request.
-- **Hardware:** Harness development and footprint measurements: Apple macOS, CPython 3.12.2, CPU only. Chiller6 GPU experiments: one NVIDIA Tesla T4 (16 GB nominal GPU memory).
+- **Hardware:** Harness development and footprint measurements: Apple macOS, CPython 3.12.2, CPU only. Chiller6 and Pump3 GPU experiments: one NVIDIA Tesla T4 per run (16 GB nominal GPU memory).
 
 ---
 
@@ -262,6 +262,7 @@ bash scripts/quickstart.sh                 # 7 CLIs end to end; prints Q_pro, PP
 | --- | --- | --- | --- |
 | Google Antigravity coding agents (Gemini / Claude models) — Haocheng Lu | Code review and audit suggestions, debugging help, test scaffolding, README formatting and slide layout | `framework/`, `tests/test_pipeline.py`, `README.md`, `docs/README_ZH.md`, `deliverables/Team16_HaochengLu_Benchmark_PPS.*` | Read and revised every change, re-ran the 10 unit tests and the full 7-CLI pipeline, re-measured RSS and prefix reuse by hand |
 | ChatGPT — Ran Tao | Assistance with experiment setup and debugging, interpretation of logs and metrics, drafting code and formatting slides | `experiments/chiller6/`; `results/chiller6/README.md`; proactive behavior evaluation; presentation content; README contributions | Reviewed experiment outputs and scoring records, checked reported values against the results |
+| ChatGPT and Codex — Xichun Fan | Help with Pump3 setup, debugging and verification code, interpreting profiling results, and drafting metric explanations, report text, slides, speaker notes and Q&A | `experiments/pump3/`, `results/pump3/`, `docs/Evaluation_Metrics.md`, `README.md`, report and presentation | The offline verification script checked six behavior scores, 30 replay trials and six kernel summaries against saved artifacts. |
 | [TBD — Teammates] | [TBD — Teammates] | [TBD — Teammates] | [TBD — Teammates] |
 
 By submitting, the team confirms that the analysis, interpretations, and conclusions are our own and that all AI assistance is disclosed above.
