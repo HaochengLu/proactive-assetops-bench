@@ -31,7 +31,7 @@
 | Item | Link |
 | --- | --- |
 | GitHub repository | https://github.com/HaochengLu/proactive-assetops-bench |
-| Experiment-tracking dashboard (public) | [TBD — Teammates] |
+| Experiment-tracking dashboard (public) | https://forge.coreweave.com/wandb/kh3482-columbia-university/hpml-team16-dashboard-working |
 | Final report | [`deliverables/Team16_HPML_Final_Report.pdf`](deliverables/) [TBD — Teammates] |
 | Final presentation | [Team16_HPML_Final_Presentation.pdf](deliverables/Team16_HPML_Final_Presentation.pdf) |
 | Benchmark & `PPS` section slides (Haocheng Lu) | [`deliverables/Team16_HaochengLu_Benchmark_PPS.pptx`](deliverables/Team16_HaochengLu_Benchmark_PPS.pptx) · [PDF](deliverables/Team16_HaochengLu_Benchmark_PPS.pdf) |
@@ -226,8 +226,8 @@ bash scripts/quickstart.sh                 # 7 CLIs end to end; prints Q_pro, PP
 
 ## 7. Experiment Tracking
 
-- **Dashboard:** [TBD — Teammates]
-- **Platform:** [TBD — Teammates]
+- **Dashboard:** [W&B project](https://forge.coreweave.com/wandb/kh3482-columbia-university/hpml-team16-dashboard-working)
+- **Platform:** Weights & Biases (W&B)
 - **Run tags:** baseline runs are tagged `cache-off`, optimized runs `cache-on`; the harness writes `cache_mode` (top level) and `concurrency`, `gpu_tag`, `dtype`, `repeat_idx` (`experiment_meta`) into every `run_summary.json`.
 - **Report or saved view:** [TBD — Teammates]
 
