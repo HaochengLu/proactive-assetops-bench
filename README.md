@@ -32,7 +32,7 @@
 | --- | --- |
 | GitHub repository | https://github.com/HaochengLu/proactive-assetops-bench |
 | Experiment-tracking dashboard (public) | [W&B — hpml-team16-dashboard-working](https://forge.coreweave.com/wandb/kh3482-columbia-university/hpml-team16-dashboard-working) |
-| Final report | `deliverables/Team16_HPML_Final_Report.pdf` (to be added to [`deliverables/`](deliverables/) with the CourseWorks upload) |
+| Final report | [`deliverables/Team16_HPML_Final_Report.pdf`](deliverables/Team16_HPML_Final_Report.pdf) |
 | Final presentation | [`deliverables/Team16_HPML_Final_Presentation.pdf`](deliverables/Team16_HPML_Final_Presentation.pdf) |
 
 The report and presentation in `deliverables/` are the same files uploaded to CourseWorks.
