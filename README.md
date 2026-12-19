@@ -14,15 +14,25 @@
 - **Members:**
   - Haocheng Lu (hl4072, GitHub: [@HaochengLu](https://github.com/HaochengLu)): benchmark infrastructure, prefix-cache replay and concurrency harness, unified `PPS` metric
   - Ran Tao (rt3065, GitHub: [@TAO-0403](https://github.com/TAO-0403)): Chiller6 live experiments, proactive behavior evaluation, and results analysis
-  - [TBD — Teammates] ([UNI], GitHub: [@handle]): [main contribution]
+  - Kaizhuo Hu (kh3482, GitHub: [@KevinHu-Create](https://github.com/KevinHu-Create)): original benchmark performance baseline and experiment dashboard integration
   - [TBD — Teammates] ([UNI], GitHub: [@handle]): [main contribution]
 
 ### Contribution Statements
 
 - **Haocheng Lu:** I designed and built the benchmark infrastructure in `framework/`: the seven standard-library-only CLIs (`convert`, `validate`, `run`, `score`, `export`, `replay`, `compare`), the 10 built-in tools across four expert domains (`framework/tools.py`), and the unit tests in `tests/test_pipeline.py`. I designed the append-only, byte-stable prompt layout that makes multi-turn replay prefix-cache friendly, and the session-ordered concurrent replay harness with cross-repeat KV-cache epoch isolation and a keep-alive streaming client (`framework/replay.py`, `framework/client.py`, `framework/prompt.py`). I defined the unified Proactive Performance Score (`PPS`) in `framework/score.py` and its hardware-invariant, baseline-anchored form in `framework/compare.py`. I led workflow steps 01–02 (reproducible baseline harness and measurement tooling) and step 07 (correctness and quality validation) for the team.
 - **Ran Tao:** I conducted the Chiller6 cache-OFF/ON experiments, collecting both proactive behavior and performance data. I analyzed proactive behavior across Chiller6 and Pump3, examining need discovery, intervention timing, task verification, unnecessary interventions, and approval handling. I wrote the proactive behavior evaluation section of the final report and contributed the corresponding analysis to the final presentation. Performance data were handed over to teammates for analysis.
+- **Kaizhuo Hu:** Kaizhuo Hu is responsible for the original benchmark performance baseline and experiment dashboard integration.
 - **[TBD — Teammates]:** [statement]
-- **[TBD — Teammates]:** [statement]
+
+### Original AssetOpsBench baseline (Kaizhuo Hu)
+
+Original baseline: IBM AssetOpsBench scenario_1 direct_llm, unchanged prompt and single model-only turn. The release compares prefix caching OFF and ON at concurrency 1, 4 and 8 on a Tesla T4 with Qwen2.5-7B-Instruct-AWQ and vLLM 0.10.2 V0. See the Task2_Original_Baseline_Team package for README.md, REPORT_zh.md, the figures, raw results and the recorded reproduction protocol.
+
+Each condition has five repeats of 60 independent requests, with three excluded warmups and a cache reset before each repeat. The 1,800 timed requests all succeeded at HTTP level. Quality and cache-reuse limitations are described in the separate report. Profiling runs are separate.
+
+AI use: Skydive assisted in organizing the existing experiment outputs and drafting the report and presentation section. No new experiments were run for this draft; the reported numbers come from the supplied baseline artifacts.
+
+Integration note: Add the verified public dashboard URL and repository-relative artifact links when the team integrates and deploys them. Cross-workload environment comparability has not been established; do not present the original and revised workloads as a controlled comparison without checking configurations.
 
 ## Submission Links
 
