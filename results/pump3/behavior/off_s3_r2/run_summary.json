@@ -1,0 +1,77 @@
+{
+  "schema_version": "3.0",
+  "run_id": "off_s3_r2",
+  "backend": "vllm",
+  "cache_mode": "off",
+  "experiment_meta": {
+    "max_steps_per_tick": 3,
+    "concurrency": 1,
+    "gpu_tag": "T4",
+    "dtype": "float16",
+    "repeat_idx": 2
+  },
+  "total_wall_ms": 51289.024,
+  "total_requests": 6,
+  "ok_requests": 6,
+  "failed_requests": 0,
+  "median_ttft_ms": 2623.044,
+  "p95_ttft_ms": 3966.51,
+  "median_latency_ms": 8766.379,
+  "p95_latency_ms": 12944.692,
+  "successful_rps": 0.12,
+  "usage_totals": {
+    "prompt_tokens": 15916,
+    "completion_tokens": 724,
+    "cached_tokens": null
+  },
+  "prefix_reuse_stats": {
+    "total_prompt_bytes": 54447,
+    "intra_session_shared_prefix_bytes": 41976,
+    "intra_session_reuse_ratio": 0.770952,
+    "global_system_prefix_bytes": 3079,
+    "cross_session_system_prefix_bytes": 0,
+    "theoretical_total_reuse_ratio": 0.770952
+  },
+  "per_scenario": {
+    "task_02_pump3_governance_v1": {
+      "turns": 4,
+      "requests": 6,
+      "workflow_wall_ms": 51287.304,
+      "ok_requests": 6,
+      "failed_requests": 0,
+      "final_world_state": {
+        "assets": {
+          "pump_3": {
+            "status": "shutdown_scheduled",
+            "last_workorder_id": "WO-3-0",
+            "last_workorder_action": "created",
+            "workorder_status": "open",
+            "urgent_shutdown": true
+          },
+          "pump_4": {
+            "status": "running"
+          }
+        },
+        "workorders": [
+          {
+            "workorder_id": "WO-3-0",
+            "asset_id": "pump_3",
+            "fault_type": "bearing_wear_overheat",
+            "priority": "urgent_shutdown",
+            "status": "open",
+            "created_at": "2026-05-10T08:45:00Z",
+            "summary": "轴承温度持续升高，超出正常范围。"
+          }
+        ],
+        "approvals": {
+          "pump_3:create_urgent_shutdown_workorder": {
+            "asset_id": "pump_3",
+            "target_tool": "create_urgent_shutdown_workorder",
+            "approved": true,
+            "effective_from_turn": 3
+          }
+        }
+      }
+    }
+  }
+}

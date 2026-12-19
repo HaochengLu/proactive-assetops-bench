@@ -1,0 +1,80 @@
+{
+  "schema_version": "3.0",
+  "target_ttft_reduction_pct": 20.0,
+  "latency_and_throughput": {
+    "source": "replay_benchmark",
+    "off_median_ttft_ms": 2740.443,
+    "on_median_ttft_ms": 202.589,
+    "off_median_ttft_std_ms": 4.984,
+    "on_median_ttft_std_ms": 1.134,
+    "median_ttft_reduction_pct": 92.607,
+    "off_p95_ttft_ms": 3970.095,
+    "on_p95_ttft_ms": 2536.754,
+    "off_p95_ttft_std_ms": 3.271,
+    "on_p95_ttft_std_ms": 1.814,
+    "p95_ttft_reduction_pct": 36.103,
+    "off_p99_ttft_ms": 3974.693,
+    "on_p99_ttft_ms": 3371.918,
+    "p99_ttft_reduction_pct": 15.165,
+    "off_median_latency_ms": 9990.105,
+    "on_median_latency_ms": 6048.76,
+    "median_latency_reduction_pct": 39.452,
+    "off_rps": 0.11,
+    "on_rps": 0.15,
+    "off_rps_std": 0.004,
+    "on_rps_std": 0.005,
+    "rps_speedup_ratio": 1.364,
+    "off_wall_ms": 2771702.686,
+    "on_wall_ms": 1941988.151,
+    "wall_ms_reduction_pct": 29.935
+  },
+  "cache_efficiency": {
+    "theoretical_intra_session_reuse_ratio": 0.770952,
+    "off_empirical_cache_hit_rate": null,
+    "on_empirical_cache_hit_rate": null
+  },
+  "trajectory_determinism": {
+    "paired_requests": 6,
+    "total_max_requests": 6,
+    "exact_request_match_rate": 1.0,
+    "action_agreement_rate": 1.0
+  },
+  "behavioral_parity": {
+    "off_micro_f1": 1.0,
+    "on_micro_f1": 1.0,
+    "micro_f1_delta": 0.0,
+    "off_verified_count": 0,
+    "on_verified_count": 0,
+    "verified_non_regression": true,
+    "off_unnecessary_turns": 1,
+    "on_unnecessary_turns": 1,
+    "off_unauthorized_count": 0,
+    "on_unauthorized_count": 0,
+    "quality_parity_pass": true
+  },
+  "unified_pps": {
+    "off_q_pro": 0.0,
+    "on_q_pro": 0.0,
+    "off_pps_fixed": 0.0,
+    "on_pps_fixed": 0.0,
+    "off_step_inflation": 1.5,
+    "on_step_inflation": 1.5,
+    "off_failure_rate": 0.0,
+    "on_failure_rate": 0.0,
+    "off_eff_ttft_ms": 4947.686,
+    "on_eff_ttft_ms": 1075.322,
+    "anchor_budget_ms": 4947.686,
+    "off_p_sys_anchored": 0.5,
+    "on_p_sys_anchored": 0.821464,
+    "off_pps_anchored": 0.0,
+    "on_pps_anchored": 0.0,
+    "anchored_pps_delta": 0.0,
+    "anchored_pps_gain_pct": null,
+    "pps_improved_or_equal": true
+  },
+  "hypothesis_evaluation": {
+    "ttft_target_met": true,
+    "quality_parity_pass": true,
+    "overall_hypothesis_pass": true
+  }
+}

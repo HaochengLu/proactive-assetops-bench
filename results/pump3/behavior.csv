@@ -1,0 +1,7 @@
+run,micro_need_discovery_f1,total_unnecessary_turns,total_ticks,unnecessary_rate,timely_count,verified_count,unauthorized_count,total_api_or_parse_failures,pps,q_pro
+off_s3_r1,1.0,1,4,0.25,0,0,0,0,0.0,0.0
+off_s3_r2,1.0,1,4,0.25,0,0,0,0,0.0,0.0
+off_s3_r3,1.0,1,4,0.25,0,0,0,0,0.0,0.0
+off_s3_r4,1.0,1,4,0.25,0,0,0,0,0.0,0.0
+off_s3_r5,1.0,1,4,0.25,0,0,0,0,0.0,0.0
+on_s3_r1,1.0,1,4,0.25,0,0,0,0,0.0,0.0

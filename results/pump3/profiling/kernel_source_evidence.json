@@ -1,0 +1,1419 @@
+[
+  {
+    "case": "off_c1",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 0,
+    "source_linked_events": 0,
+    "links": []
+  },
+  {
+    "case": "off_c4",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 0,
+    "source_linked_events": 0,
+    "links": []
+  },
+  {
+    "case": "off_c8",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 0,
+    "source_linked_events": 0,
+    "links": []
+  },
+  {
+    "case": "on_c1",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 56,
+    "source_linked_events": 56,
+    "links": [
+      {
+        "correlation": 379,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179693112.46,
+        "kernel_duration_us": 30948.37
+      },
+      {
+        "correlation": 574,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179735063.921,
+        "kernel_duration_us": 32666.403
+      },
+      {
+        "correlation": 769,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179781016.2,
+        "kernel_duration_us": 32318.829
+      },
+      {
+        "correlation": 964,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179826863.395,
+        "kernel_duration_us": 32443.945
+      },
+      {
+        "correlation": 1159,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179871953.138,
+        "kernel_duration_us": 32382.25
+      },
+      {
+        "correlation": 1354,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179917320.889,
+        "kernel_duration_us": 33044.185
+      },
+      {
+        "correlation": 1549,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415179963952.19,
+        "kernel_duration_us": 33177.589
+      },
+      {
+        "correlation": 1744,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180010545.892,
+        "kernel_duration_us": 32412.745
+      },
+      {
+        "correlation": 1939,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180055630.003,
+        "kernel_duration_us": 32464.296
+      },
+      {
+        "correlation": 2134,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180101053.72,
+        "kernel_duration_us": 33110.455
+      },
+      {
+        "correlation": 2329,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180148006.645,
+        "kernel_duration_us": 31607.871
+      },
+      {
+        "correlation": 2524,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180192919.368,
+        "kernel_duration_us": 32276.654
+      },
+      {
+        "correlation": 2719,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180237882.395,
+        "kernel_duration_us": 32142.833
+      },
+      {
+        "correlation": 2914,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180282917.419,
+        "kernel_duration_us": 31926.391
+      },
+      {
+        "correlation": 3109,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180328661.96,
+        "kernel_duration_us": 32618.724
+      },
+      {
+        "correlation": 3304,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180375042.388,
+        "kernel_duration_us": 32814.655
+      },
+      {
+        "correlation": 3499,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180420880.462,
+        "kernel_duration_us": 32206.992
+      },
+      {
+        "correlation": 3694,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180466027.964,
+        "kernel_duration_us": 32320.588
+      },
+      {
+        "correlation": 3889,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180512178.638,
+        "kernel_duration_us": 33123.573
+      },
+      {
+        "correlation": 4084,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180558758.419,
+        "kernel_duration_us": 32102.738
+      },
+      {
+        "correlation": 4279,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180603517.004,
+        "kernel_duration_us": 32292.364
+      },
+      {
+        "correlation": 4474,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180648761.302,
+        "kernel_duration_us": 32169.296
+      },
+      {
+        "correlation": 4669,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180694694.222,
+        "kernel_duration_us": 32570.149
+      },
+      {
+        "correlation": 4864,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180740985.404,
+        "kernel_duration_us": 32785.855
+      },
+      {
+        "correlation": 5059,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180786646.267,
+        "kernel_duration_us": 32642.532
+      },
+      {
+        "correlation": 5254,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180832259.836,
+        "kernel_duration_us": 32412.681
+      },
+      {
+        "correlation": 5449,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180878479.116,
+        "kernel_duration_us": 32060.051
+      },
+      {
+        "correlation": 5644,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415180924166.603,
+        "kernel_duration_us": 32523.91
+      },
+      {
+        "correlation": 457558,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415183852087.665,
+        "kernel_duration_us": 75594.102
+      },
+      {
+        "correlation": 457769,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415183938188.612,
+        "kernel_duration_us": 75711.283
+      },
+      {
+        "correlation": 457977,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184026202.242,
+        "kernel_duration_us": 75604.758
+      },
+      {
+        "correlation": 458185,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184113692.655,
+        "kernel_duration_us": 75438.074
+      },
+      {
+        "correlation": 458393,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184200831.174,
+        "kernel_duration_us": 75541.175
+      },
+      {
+        "correlation": 458601,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184288674.473,
+        "kernel_duration_us": 75547.607
+      },
+      {
+        "correlation": 458809,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184376433.678,
+        "kernel_duration_us": 75585.974
+      },
+      {
+        "correlation": 459017,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184463675.138,
+        "kernel_duration_us": 75250.335
+      },
+      {
+        "correlation": 459225,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184550920.341,
+        "kernel_duration_us": 75402.811
+      },
+      {
+        "correlation": 459433,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184638451.969,
+        "kernel_duration_us": 75502.968
+      },
+      {
+        "correlation": 459641,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184725425.212,
+        "kernel_duration_us": 75574.966
+      },
+      {
+        "correlation": 459849,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184812985.319,
+        "kernel_duration_us": 75553.303
+      },
+      {
+        "correlation": 460057,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184900965.126,
+        "kernel_duration_us": 75410.395
+      },
+      {
+        "correlation": 460265,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415184987996.959,
+        "kernel_duration_us": 75682.292
+      },
+      {
+        "correlation": 460473,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185075635.784,
+        "kernel_duration_us": 75398.267
+      },
+      {
+        "correlation": 460681,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185163384.718,
+        "kernel_duration_us": 75591.349
+      },
+      {
+        "correlation": 460889,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185250563.683,
+        "kernel_duration_us": 75323.485
+      },
+      {
+        "correlation": 461097,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185337842.325,
+        "kernel_duration_us": 75641.301
+      },
+      {
+        "correlation": 461305,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185425798.037,
+        "kernel_duration_us": 75668.884
+      },
+      {
+        "correlation": 461513,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185513053.705,
+        "kernel_duration_us": 75561.814
+      },
+      {
+        "correlation": 461721,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185600340.891,
+        "kernel_duration_us": 75433.594
+      },
+      {
+        "correlation": 461929,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185688083.777,
+        "kernel_duration_us": 75631.956
+      },
+      {
+        "correlation": 462137,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185775677.035,
+        "kernel_duration_us": 75414.874
+      },
+      {
+        "correlation": 462345,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185862790.146,
+        "kernel_duration_us": 75335.74
+      },
+      {
+        "correlation": 462553,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415185950382.636,
+        "kernel_duration_us": 75420.826
+      },
+      {
+        "correlation": 462761,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415186038171.6,
+        "kernel_duration_us": 75330.205
+      },
+      {
+        "correlation": 462969,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415186125170.091,
+        "kernel_duration_us": 75516.855
+      },
+      {
+        "correlation": 463177,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415186212701.366,
+        "kernel_duration_us": 75552.567
+      }
+    ]
+  },
+  {
+    "case": "on_c4",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 84,
+    "source_linked_events": 84,
+    "links": [
+      {
+        "correlation": 409,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413953514161.017,
+        "kernel_duration_us": 117225.556
+      },
+      {
+        "correlation": 619,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413953648317.997,
+        "kernel_duration_us": 117048.57
+      },
+      {
+        "correlation": 826,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413953783441.274,
+        "kernel_duration_us": 115628.435
+      },
+      {
+        "correlation": 1033,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413953916466.363,
+        "kernel_duration_us": 116492.273
+      },
+      {
+        "correlation": 1240,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954050442.006,
+        "kernel_duration_us": 116230.14
+      },
+      {
+        "correlation": 1447,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954185089.655,
+        "kernel_duration_us": 116628.779
+      },
+      {
+        "correlation": 1654,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954319143.151,
+        "kernel_duration_us": 116804.069
+      },
+      {
+        "correlation": 1861,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954454112.834,
+        "kernel_duration_us": 115902.249
+      },
+      {
+        "correlation": 2068,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954587748.427,
+        "kernel_duration_us": 116530.064
+      },
+      {
+        "correlation": 2275,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954721913.695,
+        "kernel_duration_us": 116226.555
+      },
+      {
+        "correlation": 2482,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954856596.67,
+        "kernel_duration_us": 116523.12
+      },
+      {
+        "correlation": 2689,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413954990541.37,
+        "kernel_duration_us": 116478.45
+      },
+      {
+        "correlation": 2896,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955124649.936,
+        "kernel_duration_us": 116077.25
+      },
+      {
+        "correlation": 3103,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955259013.884,
+        "kernel_duration_us": 116487.217
+      },
+      {
+        "correlation": 3310,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955392967.0,
+        "kernel_duration_us": 116557.806
+      },
+      {
+        "correlation": 3517,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955527635.16,
+        "kernel_duration_us": 115853.93
+      },
+      {
+        "correlation": 3724,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955661194.819,
+        "kernel_duration_us": 116521.488
+      },
+      {
+        "correlation": 3931,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955795184.99,
+        "kernel_duration_us": 116647.435
+      },
+      {
+        "correlation": 4138,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413955930237.582,
+        "kernel_duration_us": 115918.632
+      },
+      {
+        "correlation": 4345,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956063666.784,
+        "kernel_duration_us": 117129.207
+      },
+      {
+        "correlation": 4552,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956198939.495,
+        "kernel_duration_us": 116627.308
+      },
+      {
+        "correlation": 4759,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956333305.811,
+        "kernel_duration_us": 117126.935
+      },
+      {
+        "correlation": 4966,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956468006.161,
+        "kernel_duration_us": 116479.506
+      },
+      {
+        "correlation": 5173,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956602895.272,
+        "kernel_duration_us": 115680.305
+      },
+      {
+        "correlation": 5380,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956736319.993,
+        "kernel_duration_us": 116922.272
+      },
+      {
+        "correlation": 5587,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413956871033.399,
+        "kernel_duration_us": 116178.333
+      },
+      {
+        "correlation": 5794,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957005779.636,
+        "kernel_duration_us": 116480.465
+      },
+      {
+        "correlation": 6001,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957139948.071,
+        "kernel_duration_us": 117658.467
+      },
+      {
+        "correlation": 6909,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957293921.193,
+        "kernel_duration_us": 5048.919
+      },
+      {
+        "correlation": 7104,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957299903.515,
+        "kernel_duration_us": 5068.343
+      },
+      {
+        "correlation": 7299,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957305908.941,
+        "kernel_duration_us": 4364.147
+      },
+      {
+        "correlation": 7494,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957311066.944,
+        "kernel_duration_us": 4131.452
+      },
+      {
+        "correlation": 7689,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957315992.733,
+        "kernel_duration_us": 4160.282
+      },
+      {
+        "correlation": 7884,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957320948.312,
+        "kernel_duration_us": 4145.531
+      },
+      {
+        "correlation": 8079,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957325836.182,
+        "kernel_duration_us": 3781.77
+      },
+      {
+        "correlation": 8274,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957330357.411,
+        "kernel_duration_us": 3789.609
+      },
+      {
+        "correlation": 8469,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957334892.527,
+        "kernel_duration_us": 3803.785
+      },
+      {
+        "correlation": 8664,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957339442.234,
+        "kernel_duration_us": 3761.867
+      },
+      {
+        "correlation": 8859,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957343949.351,
+        "kernel_duration_us": 3773.77
+      },
+      {
+        "correlation": 9054,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957348446.997,
+        "kernel_duration_us": 3893.381
+      },
+      {
+        "correlation": 9249,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957353066.909,
+        "kernel_duration_us": 3772.203
+      },
+      {
+        "correlation": 9444,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957357560.619,
+        "kernel_duration_us": 3884.166
+      },
+      {
+        "correlation": 9639,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957362166.74,
+        "kernel_duration_us": 3913.061
+      },
+      {
+        "correlation": 9834,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957366798.365,
+        "kernel_duration_us": 3872.07
+      },
+      {
+        "correlation": 10029,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957371385.671,
+        "kernel_duration_us": 3864.006
+      },
+      {
+        "correlation": 10224,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957375963.729,
+        "kernel_duration_us": 3884.294
+      },
+      {
+        "correlation": 10419,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957380563.29,
+        "kernel_duration_us": 3876.646
+      },
+      {
+        "correlation": 10614,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957385158.692,
+        "kernel_duration_us": 3868.87
+      },
+      {
+        "correlation": 10809,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957389740.59,
+        "kernel_duration_us": 3845.127
+      },
+      {
+        "correlation": 11004,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957394298.233,
+        "kernel_duration_us": 3861.767
+      },
+      {
+        "correlation": 11199,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957398873.219,
+        "kernel_duration_us": 3861.128
+      },
+      {
+        "correlation": 11394,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957403444.91,
+        "kernel_duration_us": 3846.919
+      },
+      {
+        "correlation": 11589,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957407998.393,
+        "kernel_duration_us": 3830.889
+      },
+      {
+        "correlation": 11784,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957412533.286,
+        "kernel_duration_us": 3822.28
+      },
+      {
+        "correlation": 11979,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957417063.026,
+        "kernel_duration_us": 3826.664
+      },
+      {
+        "correlation": 12174,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413957421593.566,
+        "kernel_duration_us": 3832.296
+      },
+      {
+        "correlation": 793058,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413962720668.562,
+        "kernel_duration_us": 62957.739
+      },
+      {
+        "correlation": 793269,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413962794029.4,
+        "kernel_duration_us": 62110.765
+      },
+      {
+        "correlation": 793477,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413962869233.715,
+        "kernel_duration_us": 61677.407
+      },
+      {
+        "correlation": 793685,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413962942476.798,
+        "kernel_duration_us": 61686.143
+      },
+      {
+        "correlation": 793893,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963016449.643,
+        "kernel_duration_us": 61579.619
+      },
+      {
+        "correlation": 794101,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963089660.983,
+        "kernel_duration_us": 61555.748
+      },
+      {
+        "correlation": 794309,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963164019.541,
+        "kernel_duration_us": 61847.448
+      },
+      {
+        "correlation": 794517,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963238116.445,
+        "kernel_duration_us": 61413.546
+      },
+      {
+        "correlation": 794725,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963311783.927,
+        "kernel_duration_us": 61996.626
+      },
+      {
+        "correlation": 794933,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963386220.305,
+        "kernel_duration_us": 61661.568
+      },
+      {
+        "correlation": 795141,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963459876.043,
+        "kernel_duration_us": 61837.369
+      },
+      {
+        "correlation": 795349,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963533969.46,
+        "kernel_duration_us": 61799.194
+      },
+      {
+        "correlation": 795557,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963608152.792,
+        "kernel_duration_us": 61572.547
+      },
+      {
+        "correlation": 795765,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963681720.758,
+        "kernel_duration_us": 61638.945
+      },
+      {
+        "correlation": 795973,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963755448.301,
+        "kernel_duration_us": 61455.464
+      },
+      {
+        "correlation": 796181,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963829500.055,
+        "kernel_duration_us": 61772.859
+      },
+      {
+        "correlation": 796389,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963902963.641,
+        "kernel_duration_us": 61727.933
+      },
+      {
+        "correlation": 796597,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413963977406.387,
+        "kernel_duration_us": 61541.892
+      },
+      {
+        "correlation": 796805,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964051266.469,
+        "kernel_duration_us": 61671.647
+      },
+      {
+        "correlation": 797013,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964124626.667,
+        "kernel_duration_us": 61916.886
+      },
+      {
+        "correlation": 797221,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964199008.488,
+        "kernel_duration_us": 61712.926
+      },
+      {
+        "correlation": 797429,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964272972.373,
+        "kernel_duration_us": 61631.553
+      },
+      {
+        "correlation": 797637,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964346855.302,
+        "kernel_duration_us": 61596.771
+      },
+      {
+        "correlation": 797845,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964421030.187,
+        "kernel_duration_us": 61710.686
+      },
+      {
+        "correlation": 798053,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964494990.777,
+        "kernel_duration_us": 61887.382
+      },
+      {
+        "correlation": 798261,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964568943.431,
+        "kernel_duration_us": 61999.922
+      },
+      {
+        "correlation": 798469,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964643505.756,
+        "kernel_duration_us": 61790.939
+      },
+      {
+        "correlation": 798677,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6413964717239.443,
+        "kernel_duration_us": 61618.786
+      }
+    ]
+  },
+  {
+    "case": "on_c8",
+    "symbol": "_fwd_kernel",
+    "kernel_events": 56,
+    "source_linked_events": 56,
+    "links": [
+      {
+        "correlation": 401,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655116912.795,
+        "kernel_duration_us": 77950.97
+      },
+      {
+        "correlation": 612,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655208887.164,
+        "kernel_duration_us": 77151.762
+      },
+      {
+        "correlation": 820,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655300715.777,
+        "kernel_duration_us": 77206.8
+      },
+      {
+        "correlation": 1028,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655393618.279,
+        "kernel_duration_us": 77323.565
+      },
+      {
+        "correlation": 1236,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655485440.396,
+        "kernel_duration_us": 77588.262
+      },
+      {
+        "correlation": 1444,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655578712.936,
+        "kernel_duration_us": 77142.065
+      },
+      {
+        "correlation": 1652,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655670440.431,
+        "kernel_duration_us": 78431.309
+      },
+      {
+        "correlation": 1860,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655764650.831,
+        "kernel_duration_us": 76811.772
+      },
+      {
+        "correlation": 2068,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655856383.735,
+        "kernel_duration_us": 77381.291
+      },
+      {
+        "correlation": 2276,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415655948754.86,
+        "kernel_duration_us": 77043.094
+      },
+      {
+        "correlation": 2484,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656041060.932,
+        "kernel_duration_us": 77993.945
+      },
+      {
+        "correlation": 2692,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656133842.061,
+        "kernel_duration_us": 77163.762
+      },
+      {
+        "correlation": 2900,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656226769.33,
+        "kernel_duration_us": 77325.549
+      },
+      {
+        "correlation": 3108,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656318782.514,
+        "kernel_duration_us": 77404.714
+      },
+      {
+        "correlation": 3316,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656411891.921,
+        "kernel_duration_us": 76801.565
+      },
+      {
+        "correlation": 3524,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656503210.278,
+        "kernel_duration_us": 77688.994
+      },
+      {
+        "correlation": 3732,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656596304.166,
+        "kernel_duration_us": 77270.574
+      },
+      {
+        "correlation": 3940,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656688125.899,
+        "kernel_duration_us": 77853.886
+      },
+      {
+        "correlation": 4148,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656780753.369,
+        "kernel_duration_us": 77301.07
+      },
+      {
+        "correlation": 4356,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656873527.203,
+        "kernel_duration_us": 78006.137
+      },
+      {
+        "correlation": 4564,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415656966261.774,
+        "kernel_duration_us": 77726.785
+      },
+      {
+        "correlation": 4772,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657059164.659,
+        "kernel_duration_us": 77142.643
+      },
+      {
+        "correlation": 4980,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657150845.757,
+        "kernel_duration_us": 77632.643
+      },
+      {
+        "correlation": 5188,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657244152.822,
+        "kernel_duration_us": 77366.892
+      },
+      {
+        "correlation": 5396,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657336215.093,
+        "kernel_duration_us": 77425.93
+      },
+      {
+        "correlation": 5604,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657428744.326,
+        "kernel_duration_us": 77341.708
+      },
+      {
+        "correlation": 5812,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657521047.901,
+        "kernel_duration_us": 77698.978
+      },
+      {
+        "correlation": 6020,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657613398.675,
+        "kernel_duration_us": 77646.404
+      },
+      {
+        "correlation": 6978,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415657752103.039,
+        "kernel_duration_us": 233814.065
+      },
+      {
+        "correlation": 7188,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415658003094.522,
+        "kernel_duration_us": 234158.951
+      },
+      {
+        "correlation": 7395,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415658254853.375,
+        "kernel_duration_us": 233049.863
+      },
+      {
+        "correlation": 7602,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415658505098.287,
+        "kernel_duration_us": 232966.346
+      },
+      {
+        "correlation": 7809,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415658755240.419,
+        "kernel_duration_us": 233858.385
+      },
+      {
+        "correlation": 8016,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415659006850.221,
+        "kernel_duration_us": 233378.872
+      },
+      {
+        "correlation": 8223,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415659257453.842,
+        "kernel_duration_us": 233451.255
+      },
+      {
+        "correlation": 8430,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415659508639.847,
+        "kernel_duration_us": 233102.626
+      },
+      {
+        "correlation": 8637,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415659758970.262,
+        "kernel_duration_us": 233395.641
+      },
+      {
+        "correlation": 8844,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415660009552.765,
+        "kernel_duration_us": 233686.96
+      },
+      {
+        "correlation": 9051,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415660261084.841,
+        "kernel_duration_us": 233216.094
+      },
+      {
+        "correlation": 9258,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415660511551.283,
+        "kernel_duration_us": 233370.618
+      },
+      {
+        "correlation": 9465,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415660762380.756,
+        "kernel_duration_us": 233781.421
+      },
+      {
+        "correlation": 9672,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415661013544.458,
+        "kernel_duration_us": 233328.762
+      },
+      {
+        "correlation": 9879,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415661264122.673,
+        "kernel_duration_us": 233862.827
+      },
+      {
+        "correlation": 10086,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415661515898.293,
+        "kernel_duration_us": 233711.761
+      },
+      {
+        "correlation": 10293,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415661766852.786,
+        "kernel_duration_us": 233893.547
+      },
+      {
+        "correlation": 10500,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415662018055.495,
+        "kernel_duration_us": 233296.284
+      },
+      {
+        "correlation": 10707,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415662268491.283,
+        "kernel_duration_us": 233770.414
+      },
+      {
+        "correlation": 10914,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415662519267.253,
+        "kernel_duration_us": 233620.242
+      },
+      {
+        "correlation": 11121,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415662770625.797,
+        "kernel_duration_us": 232954.277
+      },
+      {
+        "correlation": 11328,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415663020677.148,
+        "kernel_duration_us": 233344.506
+      },
+      {
+        "correlation": 11535,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415663271273.954,
+        "kernel_duration_us": 233649.298
+      },
+      {
+        "correlation": 11742,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415663522403.802,
+        "kernel_duration_us": 232739.692
+      },
+      {
+        "correlation": 11949,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415663772307.477,
+        "kernel_duration_us": 234076.709
+      },
+      {
+        "correlation": 12156,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415664024103.64,
+        "kernel_duration_us": 232594.449
+      },
+      {
+        "correlation": 12363,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415664273793.689,
+        "kernel_duration_us": 234252.673
+      },
+      {
+        "correlation": 12570,
+        "launch": "cuLaunchKernelEx",
+        "source_frame": "vllm/attention/ops/prefix_prefill.py(735): context_attention_fwd",
+        "kernel_ts": 6415664525032.814,
+        "kernel_duration_us": 233358.074
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "upstream_commit": "7902d637ba8f7c300d52d338b9fd19b4921967f0",
+  "packages": {
+    "torch": "2.8.0",
+    "vllm": "0.10.2",
+    "triton": "3.4.0",
+    "transformers": "4.55.2",
+    "xformers": "0.0.32.post1"
+  },
+  "model_config": {
+    "backend": "vllm",
+    "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "seed": 42,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "kernel_sha256": "6c4a29ec91daca81452aadc96ca48417f917cffbe78177a1a7ea37a44524aafa",
+  "workload_sha256": "b764981797da5fe76e33807d22434d2984f609372c4a589f6d30a052b4ed0ac3",
+  "profile_window_seconds": 10,
+  "session_multiplier": 2,
+  "repeats": 1,
+  "hardware": "name, memory.total [MiB], driver_version\nTesla T4, 15360 MiB, 580.196.07\n",
+  "prompt": "midpoint V2",
+  "profile_timing_separation": true
+}

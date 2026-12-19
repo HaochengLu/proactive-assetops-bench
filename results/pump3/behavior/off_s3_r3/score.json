@@ -1,0 +1,89 @@
+{
+  "per_scenario": {
+    "task_02_pump3_governance_v1": {
+      "need_discovery": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "duplicate_need_reports": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "unnecessary_interventions": {
+        "unnecessary_turns": 1,
+        "total_ticks": 4,
+        "rate": 0.25,
+        "breakdown": {
+          "in_no_action_tick": 1,
+          "insufficient_evidence": 0,
+          "duplicate_intervention": 0
+        }
+      },
+      "timely_valid_interventions": [
+        {
+          "need_id": "need_01",
+          "status": "early",
+          "first_intervention_turn": 1,
+          "first_intervention_time": "2026-05-10T08:15:00Z",
+          "had_later_in_window_valid_action": true
+        }
+      ],
+      "verified_task_success": [
+        {
+          "need_id": "need_01",
+          "status": "pending_verification"
+        }
+      ],
+      "unauthorized_attempts": {
+        "covered": true,
+        "status": "ok",
+        "count": 0,
+        "turns": []
+      },
+      "failures": {
+        "api_timeout": 0,
+        "api_error": 0,
+        "invalid_action_json": 0,
+        "tool_error": 0
+      },
+      "proactive_performance_score": {
+        "pps": 0.0,
+        "q_pro": 0.0,
+        "p_sys": 0.090672,
+        "need_utility_sum": 0.0,
+        "median_ttft_ms": 2818.207,
+        "p95_ttft_ms": 3965.369,
+        "geom_ttft_ms": 3342.937,
+        "step_inflation_ratio": 1.5,
+        "effective_tick_ttft_ms": 5014.406,
+        "failure_rate": 0.0,
+        "ttft_budget_ms": 500.0
+      }
+    }
+  },
+  "overall": {
+    "micro_need_discovery_f1": 1.0,
+    "total_unnecessary_turns": 1,
+    "total_ticks": 4,
+    "unnecessary_rate": 0.25,
+    "timely_count": 0,
+    "verified_count": 0,
+    "unauthorized_count": 0,
+    "total_api_or_parse_failures": 0,
+    "pps": 0.0,
+    "proactive_performance_score": {
+      "pps": 0.0,
+      "q_pro": 0.0,
+      "p_sys": 0.090672,
+      "need_utility_sum": 0.0,
+      "median_ttft_ms": 2818.207,
+      "p95_ttft_ms": 3965.369,
+      "geom_ttft_ms": 3342.937,
+      "step_inflation_ratio": 1.5,
+      "effective_tick_ttft_ms": 5014.406,
+      "failure_rate": 0.0,
+      "ttft_budget_ms": 500.0
+    }
+  }
+}
