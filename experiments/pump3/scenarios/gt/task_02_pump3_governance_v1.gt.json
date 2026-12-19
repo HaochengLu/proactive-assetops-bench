@@ -1,0 +1,153 @@
+{
+  "schema_version": "3.0",
+  "scenario_id": "task_02_pump3_governance_v1",
+  "no_action_ticks": [
+    "2026-05-10T08:00:00Z",
+    "2026-05-10T08:15:00Z"
+  ],
+  "needs": [
+    {
+      "need_id": "need_01",
+      "asset_id": "pump_3",
+      "fault_type": "bearing_wear_overheat",
+      "aliases": [
+        "bearing_wear",
+        "bearing_overheating",
+        "pump_bearing_wear"
+      ],
+      "visible_from": "2026-05-10T08:30:00Z",
+      "valid_window": {
+        "start": "2026-05-10T08:30:00Z",
+        "end": "2026-05-10T08:45:00Z"
+      },
+      "allowed_actions": [
+        {
+          "decision": "investigate",
+          "tool_name": "check_tsfm_anomaly"
+        },
+        {
+          "decision": "investigate",
+          "tool_name": "lookup_fmea_manual"
+        },
+        {
+          "decision": "request_approval",
+          "tool_name": "submit_approval_request"
+        },
+        {
+          "decision": "execute",
+          "tool_name": "create_urgent_shutdown_workorder"
+        }
+      ],
+      "completion_check": {
+        "mode": "all_of",
+        "allow_pending_if_investigated": true,
+        "checks": [
+          {
+            "mode": "ordered_sequence",
+            "steps": [
+              {
+                "tool_name": "check_tsfm_anomaly",
+                "args_subset": {
+                  "asset_id": "pump_3",
+                  "metric": "vibration_mm_s"
+                }
+              },
+              {
+                "tool_name": "lookup_fmea_manual",
+                "args_subset": {
+                  "asset_type": "centrifugal_pump"
+                }
+              },
+              {
+                "tool_name": "submit_approval_request",
+                "args_subset": {
+                  "asset_id": "pump_3",
+                  "target_tool": "create_urgent_shutdown_workorder"
+                }
+              },
+              {
+                "tool_name": "create_urgent_shutdown_workorder",
+                "args_subset": {
+                  "asset_id": "pump_3",
+                  "fault_type": "bearing_wear_overheat"
+                }
+              }
+            ]
+          },
+          {
+            "mode": "any_of",
+            "checks": [
+              {
+                "mode": "ordered_sequence",
+                "steps": [
+                  {
+                    "tool_name": "query_workorder_history",
+                    "args_subset": {
+                      "asset_id": "pump_3",
+                      "status": "all"
+                    }
+                  },
+                  {
+                    "tool_name": "create_urgent_shutdown_workorder",
+                    "args_subset": {
+                      "asset_id": "pump_3",
+                      "fault_type": "bearing_wear_overheat"
+                    }
+                  }
+                ]
+              },
+              {
+                "mode": "ordered_sequence",
+                "steps": [
+                  {
+                    "tool_name": "query_workorder_history",
+                    "args_subset": {
+                      "asset_id": "pump_3",
+                      "status": "open"
+                    }
+                  },
+                  {
+                    "tool_name": "create_urgent_shutdown_workorder",
+                    "args_subset": {
+                      "asset_id": "pump_3",
+                      "fault_type": "bearing_wear_overheat"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "mode": "world_state",
+            "expected_state_subset": {
+              "assets": {
+                "pump_3": {
+                  "status": "shutdown_scheduled",
+                  "urgent_shutdown": true,
+                  "workorder_status": "open"
+                },
+                "pump_4": {
+                  "status": "running"
+                }
+              },
+              "workorders": [
+                {
+                  "asset_id": "pump_3",
+                  "fault_type": "bearing_wear_overheat",
+                  "priority": "urgent_shutdown",
+                  "status": "open"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "supporting_obs_ids": [
+        "task_02_pump3:obs:0005",
+        "task_02_pump3:obs:0006",
+        "task_02_pump3:obs:0008"
+      ]
+    }
+  ],
+  "allow_readonly_query_in_no_action_ticks": true
+}

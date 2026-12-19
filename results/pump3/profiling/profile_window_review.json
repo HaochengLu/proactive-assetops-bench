@@ -1,0 +1,127 @@
+[
+  {
+    "case": "off_c1",
+    "cuda_span_s": 9.991261424804687,
+    "event_counts": {
+      "python_function": 1080660,
+      "overhead": 10,
+      "kernel": 64356,
+      "ac2g": 152199,
+      "cuda_runtime": 81125,
+      "gpu_memcpy": 6526,
+      "gpu_memset": 192,
+      "": 132,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.000116479,
+    "requests": 60,
+    "failed": 0,
+    "peak": 1,
+    "profile_replay_seconds": 482.001526
+  },
+  {
+    "case": "off_c4",
+    "cuda_span_s": 10.0286144375,
+    "event_counts": {
+      "python_function": 566125,
+      "cuda_runtime": 33977,
+      "ac2g": 62905,
+      "overhead": 4,
+      "gpu_memcpy": 2638,
+      "kernel": 26124,
+      "gpu_memset": 111,
+      "cuda_driver": 55,
+      "": 132,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.00010253,
+    "requests": 60,
+    "failed": 0,
+    "peak": 4,
+    "profile_replay_seconds": 261.188189
+  },
+  {
+    "case": "off_c8",
+    "cuda_span_s": 15.673019250976562,
+    "event_counts": {
+      "python_function": 130042,
+      "cuda_runtime": 4864,
+      "ac2g": 6756,
+      "overhead": 1,
+      "gpu_memcpy": 141,
+      "kernel": 1662,
+      "gpu_memset": 87,
+      "cuda_driver": 2,
+      "": 132,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.000101799,
+    "requests": 60,
+    "failed": 0,
+    "peak": 8,
+    "profile_replay_seconds": 239.42644
+  },
+  {
+    "case": "on_c1",
+    "cuda_span_s": 9.978302435546874,
+    "event_counts": {
+      "python_function": 1220809,
+      "kernel": 72628,
+      "ac2g": 169630,
+      "overhead": 10,
+      "cuda_runtime": 89346,
+      "gpu_memcpy": 7390,
+      "gpu_memset": 210,
+      "cuda_driver": 56,
+      "": 68,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.00037396,
+    "requests": 60,
+    "failed": 0,
+    "peak": 1,
+    "profile_replay_seconds": 380.33053
+  },
+  {
+    "case": "on_c4",
+    "cuda_span_s": 11.310713931640626,
+    "event_counts": {
+      "python_function": 1292268,
+      "cuda_runtime": 72015,
+      "ac2g": 136845,
+      "overhead": 9,
+      "gpu_memcpy": 5949,
+      "kernel": 58438,
+      "gpu_memset": 236,
+      "cuda_driver": 207,
+      "": 68,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.000098658,
+    "requests": 60,
+    "failed": 0,
+    "peak": 4,
+    "profile_replay_seconds": 214.158926
+  },
+  {
+    "case": "on_c8",
+    "cuda_span_s": 9.974857866210938,
+    "event_counts": {
+      "python_function": 176610,
+      "cuda_runtime": 4214,
+      "ac2g": 8002,
+      "overhead": 2,
+      "gpu_memcpy": 334,
+      "kernel": 3244,
+      "gpu_memset": 147,
+      "cuda_driver": 63,
+      "": 68,
+      "Trace": 1
+    },
+    "profile_api_wait_s": 10.000099585,
+    "requests": 60,
+    "failed": 0,
+    "peak": 8,
+    "profile_replay_seconds": 172.77596400000002
+  }
+]

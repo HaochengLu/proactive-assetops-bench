@@ -1,0 +1,174 @@
+{
+  "schema_version": "3.0",
+  "backend": "vllm",
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "cache_mode": "off",
+  "experiment_meta": {
+    "concurrency": 4,
+    "effective_concurrency": 4,
+    "session_multiplier": 2,
+    "isolate_repeat_cache": true,
+    "warmup_sessions": 0,
+    "repeats": 5,
+    "gpu_tag": "T4",
+    "dtype": "float16"
+  },
+  "trajectory_stats": {
+    "num_sessions": 10,
+    "requests_per_repeat": 60
+  },
+  "aggregate": {
+    "total_timed_requests": 300,
+    "ok_requests": 300,
+    "failed_requests": 0,
+    "total_wall_ms": 1536434.001,
+    "mean_repeat_wall_ms": 307286.8,
+    "median_ttft_ms": 7479.104,
+    "p95_ttft_ms": 16313.941,
+    "p99_ttft_ms": 16838.488,
+    "median_latency_ms": 16698.245,
+    "p95_latency_ms": 27781.09,
+    "mean_session_wall_ms": 108019.053,
+    "p95_session_wall_ms": 118504.851,
+    "successful_rps": 0.2,
+    "usage_totals": {
+      "prompt_tokens": 801200,
+      "completion_tokens": 38706,
+      "cached_tokens": null,
+      "cache_hit_rate": null
+    }
+  },
+  "repeat_summary": {
+    "median_ttft_ms": {
+      "mean": 7581.959,
+      "std": 214.292
+    },
+    "p95_ttft_ms": {
+      "mean": 16281.968,
+      "std": 338.167
+    },
+    "p99_ttft_ms": {
+      "mean": 16772.105,
+      "std": 64.916
+    },
+    "successful_rps": {
+      "mean": 0.198,
+      "std": 0.004
+    },
+    "wall_ms": {
+      "mean": 307286.8,
+      "std": 4325.994
+    }
+  },
+  "by_seq_idx": {
+    "0": {
+      "count": 50,
+      "median_ttft_ms": 6971.135,
+      "p95_ttft_ms": 7829.095,
+      "mean_prompt_tokens": 1701.0,
+      "mean_cached_tokens": null
+    },
+    "1": {
+      "count": 50,
+      "median_ttft_ms": 7371.74,
+      "p95_ttft_ms": 9660.196,
+      "mean_prompt_tokens": 2058.0,
+      "mean_cached_tokens": null
+    },
+    "2": {
+      "count": 50,
+      "median_ttft_ms": 7483.953,
+      "p95_ttft_ms": 10040.161,
+      "mean_prompt_tokens": 2386.0,
+      "mean_cached_tokens": null
+    },
+    "3": {
+      "count": 50,
+      "median_ttft_ms": 6011.704,
+      "p95_ttft_ms": 12027.153,
+      "mean_prompt_tokens": 2867.0,
+      "mean_cached_tokens": null
+    },
+    "4": {
+      "count": 50,
+      "median_ttft_ms": 8177.774,
+      "p95_ttft_ms": 16280.885,
+      "mean_prompt_tokens": 3227.0,
+      "mean_cached_tokens": null
+    },
+    "5": {
+      "count": 50,
+      "median_ttft_ms": 8379.682,
+      "p95_ttft_ms": 16838.621,
+      "mean_prompt_tokens": 3785.0,
+      "mean_cached_tokens": null
+    }
+  },
+  "repeats_detail": [
+    {
+      "repeat_idx": 0,
+      "wall_ms": 314935.266,
+      "ok_requests": 60,
+      "failed_requests": 0,
+      "median_ttft_ms": 7912.113,
+      "p95_ttft_ms": 16700.991,
+      "p99_ttft_ms": 16723.409,
+      "median_latency_ms": 16583.135,
+      "p95_latency_ms": 27929.335,
+      "successful_rps": 0.19,
+      "cached_tokens": null
+    },
+    {
+      "repeat_idx": 1,
+      "wall_ms": 306274.748,
+      "ok_requests": 60,
+      "failed_requests": 0,
+      "median_ttft_ms": 7479.104,
+      "p95_ttft_ms": 16074.391,
+      "p99_ttft_ms": 16838.621,
+      "median_latency_ms": 16822.416,
+      "p95_latency_ms": 27629.822,
+      "successful_rps": 0.2,
+      "cached_tokens": null
+    },
+    {
+      "repeat_idx": 2,
+      "wall_ms": 305730.511,
+      "ok_requests": 60,
+      "failed_requests": 0,
+      "median_ttft_ms": 7671.747,
+      "p95_ttft_ms": 16596.249,
+      "p99_ttft_ms": 16838.811,
+      "median_latency_ms": 16659.512,
+      "p95_latency_ms": 28138.433,
+      "successful_rps": 0.2,
+      "cached_tokens": null
+    },
+    {
+      "repeat_idx": 3,
+      "wall_ms": 304808.96,
+      "ok_requests": 60,
+      "failed_requests": 0,
+      "median_ttft_ms": 7369.702,
+      "p95_ttft_ms": 16049.048,
+      "p99_ttft_ms": 16697.913,
+      "median_latency_ms": 16700.088,
+      "p95_latency_ms": 27738.192,
+      "successful_rps": 0.2,
+      "cached_tokens": null
+    },
+    {
+      "repeat_idx": 4,
+      "wall_ms": 304684.516,
+      "ok_requests": 60,
+      "failed_requests": 0,
+      "median_ttft_ms": 7477.131,
+      "p95_ttft_ms": 15989.161,
+      "p99_ttft_ms": 16761.772,
+      "median_latency_ms": 16554.14,
+      "p95_latency_ms": 27596.405,
+      "successful_rps": 0.2,
+      "cached_tokens": null
+    }
+  ]
+}
